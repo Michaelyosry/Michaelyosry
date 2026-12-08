@@ -41,21 +41,12 @@ I'm currently developing my expertise in Financial Analysis and FP&A, with a foc
 - Performed data cleaning and exploratory data analysis using R.
 - Compared usage behavior between annual members and casual riders.
 
-[View Project](https://www.kaggle.com/code/michaelyosry/cyclistic-bike-share-a-google-case-study)
-
 **2. Financial Statement Analysis – Edita Food Industries**
 
 - Financial statement analysis.
 - Profitability and liquidity assessment.
 - Horizontal and vertical analysis.
 - Business performance evaluation.
-
-**3. Manufacturing Financial Analysis & FP&A**
-
-- Financial modeling and forecasting.
-- Product profitability analysis.
-- Budgeting and scenario analysis.
-- Working capital assessment.
 
 ###  Certifications
 
