@@ -6,7 +6,7 @@ I'm an accounting professional with 4 years of experience in accounting, cost an
 
 I'm currently developing my expertise in Financial Analysis and FP&A, with a focus on transforming financial data into meaningful business insights that support better decision-making.
 
-### 💼 Professional Background
+### Professional Background
 
 - 4 years of experience in accounting and financial operations.
 - Experience in Accounts Receivable, Accounts Payable, and Cost Accounting.
@@ -14,7 +14,7 @@ I'm currently developing my expertise in Financial Analysis and FP&A, with a foc
 - Experience in product costing, pricing analysis, and inventory valuation.
 - Interested in Financial Planning & Analysis (FP&A) and business performance analysis.
 
-### 🛠️ Skills & Tools
+### Skills & Tools
 
 **Financial Skills**
 
@@ -33,7 +33,7 @@ I'm currently developing my expertise in Financial Analysis and FP&A, with a foc
 - Data Visualization
 - SQL *(add when ready)*
 
-### 📊 Featured Projects
+### Featured Projects
 
 **1. Cyclistic Bike-Share – Google Data Analytics Case Study**
 
@@ -57,12 +57,12 @@ I'm currently developing my expertise in Financial Analysis and FP&A, with a foc
 - Budgeting and scenario analysis.
 - Working capital assessment.
 
-### 🎓 Certifications
+###  Certifications
 
 - Google Data Analytics Professional Certificate
 - Cost Accounting Specialization – University of Munich (Coursera)
 
-### 📫 Connect With Me
+###  Connect With Me
 
 - LinkedIn: [www.linkedin.com/in/michael-yosry/](http://www.linkedin.com/in/michael-yosry/)
 - Email: michael.yosry22\@gmail.com
